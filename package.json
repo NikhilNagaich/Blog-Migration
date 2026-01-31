@@ -1,0 +1,19 @@
+{
+  "name": "sanity-blog-import",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Import blog posts from CSV to Sanity CMS",
+  "main": "importBlogs.js",
+  "scripts": {
+    "import": "node importBlogs.js"
+  },
+  "dependencies": {
+    "@sanity/client": "^6.15.0",
+    "@sanity/block-tools": "^3.70.0",
+    "@sanity/schema": "^3.37.3",
+    "jsdom": "^24.0.0",
+    "d3-dsv": "^3.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
+
